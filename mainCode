@@ -19,19 +19,6 @@
 \usepackage{tabularx}
 \input{glyphtounicode}
 
-
-%----------FONT OPTIONS----------
-% sans-serif
-% \usepackage[sfdefault]{FiraSans}
-% \usepackage[sfdefault]{roboto}
-% \usepackage[sfdefault]{noto-sans}
-% \usepackage[default]{sourcesanspro}
-
-% serif
-% \usepackage{CormorantGaramond}
-% \usepackage{charter}
-
-
 \pagestyle{fancy}
 \fancyhf{} % clear all header and footer fields
 \fancyfoot{}
@@ -105,16 +92,11 @@
 \begin{document}
 
 %----------HEADING----------
-% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
-%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
-% \end{tabular*}
-
 \begin{center}
     \textbf{\Huge \scshape Gavyn Welsh} \\ \vspace{1pt}
     \small 720-724-1670 $|$ \href{mailto:GavynWelsh2@gmail.com}{\underline{GavynWelsh2@gmail.com}} $|$ 
-    \href{https://linkedin.com/in/...}{\underline{}} $|$
-    \href{https://github.com/GavynWelsh}{\underline{github.com/GavynWelsh}}
+    \href{https://www.linkedin.com/in/gavyn-welsh-b42549227/}{\underline{linkedin.com/in/Gavyn}} $|$
+    \href{https://github.com/GavynWelsh}{\underline{github.com/Gavyn}}
 \end{center}
 
 
@@ -134,45 +116,27 @@
 \section{Experience}
   \resumeSubHeadingListStart
 
-    \resumeSubheading
-      {Undergraduate Research Assistant}{June 2020 -- Present}
-      {Texas A\&M University}{College Station, TX}
-      \resumeItemListStart
-        \resumeItem{Developed a REST API using FastAPI and PostgreSQL to store data from learning management systems}
-        \resumeItem{Developed a full-stack web application using Flask, React, PostgreSQL and Docker to analyze GitHub data}
-        \resumeItem{Explored ways to visualize GitHub collaboration in a classroom setting}
-      \resumeItemListEnd
-      
-% -----------Multiple Positions Heading-----------
-%    \resumeSubSubheading
-%     {Software Engineer I}{Oct 2014 - Sep 2016}
-%     \resumeItemListStart
-%        \resumeItem{Apache Beam}
-%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
-%     \resumeItemListEnd
-%    \resumeSubHeadingListEnd
-%-------------------------------------------
+\resumeSubheading
+  {Radio Frequency Engineer}{July 2022 -- Present}
+  {140th Communication Squadron}{Buckley Space Force Base, CO (On-site)}
+  \resumeItemListStart
+    \resumeItem{Oversee and maintain the base’s \textbf{cyber and radio frequency infrastructure}, supporting both \textbf{Secure Internet Protocol Router Network (SIPR)} and \textbf{Non-Classified Internet Protocol Router Network (NIPR)} environments.}
+    \resumeItem{Administer and optimize \textbf{Harris} and \textbf{Motorola} radio networks to ensure seamless command, control, and communications (C3) for mission-critical flight operations.}
+    \resumeItem{Coordinate with cybersecurity, IT, and flight operations teams to uphold system reliability, information assurance, and mission readiness in support of state and federal objectives.}
+  \resumeItemListEnd
 
-    \resumeSubheading
-      {Information Technology Support Specialist}{Sep. 2018 -- Present}
-      {Southwestern University}{Georgetown, TX}
-      \resumeItemListStart
-        \resumeItem{Communicate with managers to set up campus computers used on campus}
-        \resumeItem{Assess and troubleshoot computer problems brought by students, faculty and staff}
-        \resumeItem{Maintain upkeep of computers, classroom equipment, and 200 printers across campus}
-    \resumeItemListEnd
 
-    \resumeSubheading
-      {Artificial Intelligence Research Assistant}{May 2019 -- July 2019}
-      {Southwestern University}{Georgetown, TX}
-      \resumeItemListStart
-        \resumeItem{Explored methods to generate video game dungeons based off of \emph{The Legend of Zelda}}
-        \resumeItem{Developed a game in Java to test the generated dungeons}
-        \resumeItem{Contributed 50K+ lines of code to an established codebase via Git}
-        \resumeItem{Conducted  a human subject study to determine which video game dungeon generation technique is enjoyable}
-        \resumeItem{Wrote an 8-page paper and gave multiple presentations on-campus}
-        \resumeItem{Presented virtually to the World Conference on Computational Intelligence}
-      \resumeItemListEnd
+\resumeSubheading
+  {CFK Technician}{March 2025 -- October 2025}
+  {380th Communication Squadron}{Al Dhafra Air Base, UAE}
+  \resumeItemListStart
+    \resumeItem{Deployed in a \textbf{wartime operational environment} as part of an \textbf{Expeditionary Communications Squadron}, responsible for establishing and maintaining mission-critical communications infrastructure.}
+    \resumeItem{Operated and maintained the \textbf{Communications Flyaway Kit (CFK)}, a mobile satellite-based system providing secure \textbf{SIPR} and \textbf{NIPR} network connectivity and voice communications in austere and high-tempo conditions.}
+    \resumeItem{Rapidly deployed and configured communications nodes to restore connectivity for command-and-control operations, enabling effective coordination between U.S. and coalition forces.}
+    \resumeItem{Troubleshot and repaired networking and radio frequency transmission equipment under time-sensitive and resource-constrained conditions to ensure continuous mission readiness.}
+    \resumeItem{Collaborated with joint communications teams to sustain secure, reliable information exchange in support of combat and intelligence operations.}
+  \resumeItemListEnd
+
 
   \resumeSubHeadingListEnd
 
@@ -181,29 +145,25 @@
 \section{Projects}
     \resumeSubHeadingListStart
       \resumeProjectHeading
-          {\textbf{MSFVenom Wrapper (CLI)} $|$ \emph{Python, msfvenom, nmap, socket, colorama}}{January 2022}
-          \resumeItemListStart
-            \resumeItem{Developed a Python command-line wrapper to streamline MSFVenom payload discovery and generation using subprocess integration with \texttt{msfvenom}.}
-            \resumeItem{Implemented helper modules to gather local networking details (IP, subnet), query available payloads, and format/validate user input with \texttt{colorama} for readable console output.}
-            \resumeItem{Integrated network reconnaissance helpers that invoke \texttt{nmap} for ping sweeps, stealth scans and OS detection, plus utilities to list local ports (\texttt{netstat}).}
-            \resumeItem{Built an interactive payload creation flow with guided prompts, input validation, and modular functions to assemble final command lines.}
-            \resumeItem{Focused on modular, reusable functions (e.g., \texttt{get\_ip()}, \texttt{get\_subnet()}, \texttt{list\_payloads()}, \texttt{ping\_sweep()}) to support further automation and testing.}
-            \resumeItem{Ensured ethical usage by documenting that tools are intended for authorized testing and lab environments only.}
-          \resumeItemListEnd
-
+        {\textbf{MSFVenom Wrapper (CLI)} $|$ \emph{Python, msfvenom, nmap, socket, colorama}}{January 2022}
+        \resumeItemListStart
+          \resumeItem{Built a Python CLI wrapper to streamline \texttt{msfvenom} payload discovery and generation with subprocess integration and guided prompts.}
+          \resumeItem{Integrated reconnaissance helpers (\texttt{nmap}, \texttt{netstat}) and network utilities to auto-detect IP/subnet and validate inputs for reliable payload creation.}
+          \resumeItem{Structured modular functions for reuse and testing (e.g., \texttt{get\_ip()}, \texttt{list\_payloads()}); documented intended use for authorized testing and lab environments only.}
+        \resumeItemListEnd
     \resumeSubHeadingListEnd
+
 
 
 %
 %-----------Certifications-----------
-\section{Technical Skills}
+\section{Certifications}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: Java, Python, SQL (Postgres), JavaScript, HTML/CSS} \\
-     \textbf{Frameworks}{: React, Node.js, Flask, JUnit, WordPress, Material-UI, FastAPI} \\
-     \textbf{Developer Tools}{: Git, Docker, TravisCI, Google Cloud Platform, VS Code, Visual Studio, PyCharm, IntelliJ, Eclipse} \\
-     \textbf{Libraries}{: pandas, NumPy, Matplotlib}
-    }}
+    \textbf{CompTIA Network+ (N10-009)} \hfill \textit{Issued: Jan 2026} }} \\
+    \textbf{SCI / Top Secret Clearance} \hfill \textit{Issued: Jan 2023} \\
+    \textbf{CompTIA Security+ (SY0-701)} \hfill \textit{Issued: Apr 2022} \\
+    \textbf{CSU Cybersecurity Bootcamp Certificate} \hfill \textit{Issued: Jan 2022} \\
  \end{itemize}
  
 %
@@ -213,9 +173,7 @@
     \small{\item{
      \textbf{Languages}{: Java, Python, SQL (Postgres), JavaScript, HTML/CSS} \\
      \textbf{Frameworks}{: React, Node.js, Flask, JUnit, WordPress, Material-UI, FastAPI} \\
-     \textbf{Developer Tools}{: Git, Docker, TravisCI, Google Cloud Platform, VS Code, Visual Studio, PyCharm, IntelliJ, Eclipse} \\
-     \textbf{Libraries}{: pandas, NumPy, Matplotlib}
-    }}
+     \textbf{Developer Tools}{: Git, Docker, Google Cloud Platform, VS Code, Visual Studio, PyCharm, IntelliJ, Eclipse} 
  \end{itemize}
 
 
